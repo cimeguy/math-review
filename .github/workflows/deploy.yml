@@ -1,0 +1,57 @@
+# GitHub Pages 部署（VitePress 站点位于仓库的 site/ 子目录）
+#
+# ⚠️ 上线前必改：
+#   1. 把 site/docs/.vitepress/config.mts 里的 `base` 改成 '/<仓库名>/'
+#      （例如仓库名是 Math，则 base: '/Math/'，注意前后都要有斜杠）。
+#   2. 在 GitHub 仓库 Settings → Pages → Build and deployment → Source 选择 "GitHub Actions"。
+#
+# 该 workflow 文件实际生效路径需为仓库根目录 .github/workflows/deploy.yml。
+# 当前仓库的 VitePress 在 site/ 子目录下，故下面所有 npm 命令都在 site/ 中执行；
+# 若把 site/ 提升为仓库根目录，请把 working-directory 与 path 里的 site/ 去掉。
+
+name: Deploy VitePress site to Pages
+
+on:
+  push:
+    branches: [master, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: npm ci || npm install
+      - name: Build with VitePress
+        run: npm run build
+      - uses: actions/configure-pages@v4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/docs/.vitepress/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

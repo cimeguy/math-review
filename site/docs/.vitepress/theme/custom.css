@@ -1,0 +1,68 @@
+/* ===========================================================================
+   三版本注解块的显隐控制（核心机制）
+   - .ann 默认隐藏 => 原版(original) 与「未设置」都看不到任何注解，只剩原文正文
+   - data-version=cs       => 仅显示 .ann-cs
+   - data-version=freshman => 仅显示 .ann-freshman
+   data-version 由 config 的内联 <head> 脚本 + VersionSwitcher 组件写到 <html> 上
+   =========================================================================== */
+.ann {
+  display: none;
+}
+html[data-version='cs'] .ann-cs {
+  display: block;
+}
+html[data-version='freshman'] .ann-freshman {
+  display: block;
+}
+
+/* ===========================================================================
+   注解块外观
+   =========================================================================== */
+.ann {
+  margin: 16px 0;
+  padding: 12px 16px 4px;
+  border-radius: 8px;
+  border-left: 4px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+.ann .ann-title {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.ann .ann-body > :first-child {
+  margin-top: 0;
+}
+
+/* 计算机专业视角：偏蓝 */
+.ann-cs {
+  border-left-color: #3b82f6;
+  background: color-mix(in srgb, #3b82f6 8%, var(--vp-c-bg-soft));
+}
+.ann-cs .ann-title {
+  color: #2563eb;
+}
+
+/* 大一新生提示：偏绿 */
+.ann-freshman {
+  border-left-color: #22c55e;
+  background: color-mix(in srgb, #22c55e 8%, var(--vp-c-bg-soft));
+}
+.ann-freshman .ann-title {
+  color: #16a34a;
+}
+
+/* 暗色模式下徽章颜色提亮一点 */
+.dark .ann-cs .ann-title {
+  color: #60a5fa;
+}
+.dark .ann-freshman .ann-title {
+  color: #4ade80;
+}
+
+/* KaTeX 行间公式在窄屏可横向滚动，避免溢出 */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+}
