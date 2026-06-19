@@ -84,6 +84,11 @@ export default defineConfig({
           { text: '第3章 导数的应用', link: '/advanced-math/3-applications-of-derivatives' },
         ],
       },
+      { text: '返回主页', link: 'https://cimeguy.github.io' },
+    ],
+
+    socialLinks: [
+      { icon: 'github', link: 'https://github.com/cimeguy/math-review' },
     ],
 
     sidebar: {
