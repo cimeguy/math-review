@@ -26,7 +26,7 @@ export default defineConfig({
 
   // GitHub Pages 部署用：上线前把 base 改成 "/<仓库名>/"（带前后斜杠）。
   // 例如仓库名为 Math，则 base: '/Math/'。本地开发可保持 '/'。
-  base: '/Math/',
+  base: '/math-review/',
 
   // 防止三版本切换时页面闪一下未注解状态：首屏渲染前就根据 localStorage
   // 把 data-version 写到 <html> 上（默认 original）。
