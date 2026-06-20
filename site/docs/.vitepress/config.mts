@@ -111,6 +111,46 @@ export default defineConfig({
           { text: '第5章 数理统计', link: '/probability/5-mathematical-statistics' },
         ],
       },
+      {
+        text: '习题精讲',
+        items: [
+          {
+            text: '高等数学',
+            items: [
+              { text: '极限', link: '/advanced-math-exercises/1-limit' },
+              { text: '函数', link: '/advanced-math-exercises/2-function' },
+              { text: '一元函数微分学', link: '/advanced-math-exercises/3-differentiation-of-functions-of-single-variable' },
+              { text: '一元函数积分学', link: '/advanced-math-exercises/4-integal-of-functions-of-single-variable' },
+              { text: '向量代数与空间解析几何', link: '/advanced-math-exercises/5-vector-algebra-and-space-analytic-geometry' },
+              { text: '多元函数微分学', link: '/advanced-math-exercises/6-differential-calculus-of-multivariate-functions' },
+              { text: '多元函数积分学', link: '/advanced-math-exercises/7-integral-calculus-of-multivariate-functions' },
+              { text: '无穷级数', link: '/advanced-math-exercises/8-infinite-series' },
+              { text: '微分方程', link: '/advanced-math-exercises/9-differential-equation' },
+            ],
+          },
+          {
+            text: '线性代数',
+            items: [
+              { text: '行列式', link: '/linear-algebra-exercises/1-determinant' },
+              { text: '矩阵', link: '/linear-algebra-exercises/2-matrix' },
+              { text: '向量', link: '/linear-algebra-exercises/3-vector' },
+              { text: '线性方程组', link: '/linear-algebra-exercises/4-linear-equations-system' },
+              { text: '相似矩阵', link: '/linear-algebra-exercises/5-similar' },
+              { text: '二次型', link: '/linear-algebra-exercises/6-quadratic-form' },
+            ],
+          },
+          {
+            text: '概率统计',
+            items: [
+              { text: '随机事件与概率', link: '/probability-exercises/1-random-events-and-probability' },
+              { text: '随机变量及其分布', link: '/probability-exercises/2-random-variables-and-distribution' },
+              { text: '数字特征', link: '/probability-exercises/3-digital-features' },
+              { text: '大数定律与中心极限定理', link: '/probability-exercises/4-law-of-large-numbers-and-central-limit-theorem' },
+              { text: '数理统计', link: '/probability-exercises/5-mathematical-statistics' },
+            ],
+          },
+        ],
+      },
       { text: '返回主页', link: 'https://cimeguy.github.io' },
     ],
 
@@ -160,6 +200,50 @@ export default defineConfig({
             { text: '第3章 数字特征', link: '/probability/3-digital-features' },
             { text: '第4章 大数定律与中心极限定理', link: '/probability/4-law-of-large-numbers-and-central-limit-theorem' },
             { text: '第5章 数理统计', link: '/probability/5-mathematical-statistics' },
+          ],
+        },
+      ],
+      '/advanced-math-exercises/': [
+        {
+          text: '高等数学 · 习题',
+          collapsed: false,
+          items: [
+            { text: '极限', link: '/advanced-math-exercises/1-limit' },
+            { text: '函数', link: '/advanced-math-exercises/2-function' },
+            { text: '一元函数微分学', link: '/advanced-math-exercises/3-differentiation-of-functions-of-single-variable' },
+            { text: '一元函数积分学', link: '/advanced-math-exercises/4-integal-of-functions-of-single-variable' },
+            { text: '向量代数与空间解析几何', link: '/advanced-math-exercises/5-vector-algebra-and-space-analytic-geometry' },
+            { text: '多元函数微分学', link: '/advanced-math-exercises/6-differential-calculus-of-multivariate-functions' },
+            { text: '多元函数积分学', link: '/advanced-math-exercises/7-integral-calculus-of-multivariate-functions' },
+            { text: '无穷级数', link: '/advanced-math-exercises/8-infinite-series' },
+            { text: '微分方程', link: '/advanced-math-exercises/9-differential-equation' },
+          ],
+        },
+      ],
+      '/linear-algebra-exercises/': [
+        {
+          text: '线性代数 · 习题',
+          collapsed: false,
+          items: [
+            { text: '行列式', link: '/linear-algebra-exercises/1-determinant' },
+            { text: '矩阵', link: '/linear-algebra-exercises/2-matrix' },
+            { text: '向量', link: '/linear-algebra-exercises/3-vector' },
+            { text: '线性方程组', link: '/linear-algebra-exercises/4-linear-equations-system' },
+            { text: '相似矩阵', link: '/linear-algebra-exercises/5-similar' },
+            { text: '二次型', link: '/linear-algebra-exercises/6-quadratic-form' },
+          ],
+        },
+      ],
+      '/probability-exercises/': [
+        {
+          text: '概率统计 · 习题',
+          collapsed: false,
+          items: [
+            { text: '随机事件与概率', link: '/probability-exercises/1-random-events-and-probability' },
+            { text: '随机变量及其分布', link: '/probability-exercises/2-random-variables-and-distribution' },
+            { text: '数字特征', link: '/probability-exercises/3-digital-features' },
+            { text: '大数定律与中心极限定理', link: '/probability-exercises/4-law-of-large-numbers-and-central-limit-theorem' },
+            { text: '数理统计', link: '/probability-exercises/5-mathematical-statistics' },
           ],
         },
       ],

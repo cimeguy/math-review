@@ -77,3 +77,33 @@ features:
 - [第4章 大数定律与中心极限定理](/probability/4-law-of-large-numbers-and-central-limit-theorem)
 - [第5章 数理统计](/probability/5-mathematical-statistics)
 
+## 习题精讲
+
+按章配套例题精讲，与上方知识章节一一对应。
+
+### 高等数学（习题）
+- [极限](/advanced-math-exercises/1-limit)
+- [函数](/advanced-math-exercises/2-function)
+- [一元函数微分学](/advanced-math-exercises/3-differentiation-of-functions-of-single-variable)
+- [一元函数积分学](/advanced-math-exercises/4-integal-of-functions-of-single-variable)
+- [向量代数与空间解析几何](/advanced-math-exercises/5-vector-algebra-and-space-analytic-geometry)
+- [多元函数微分学](/advanced-math-exercises/6-differential-calculus-of-multivariate-functions)
+- [多元函数积分学](/advanced-math-exercises/7-integral-calculus-of-multivariate-functions)
+- [无穷级数](/advanced-math-exercises/8-infinite-series)
+- [微分方程](/advanced-math-exercises/9-differential-equation)
+
+### 线性代数（习题）
+- [行列式](/linear-algebra-exercises/1-determinant)
+- [矩阵](/linear-algebra-exercises/2-matrix)
+- [向量](/linear-algebra-exercises/3-vector)
+- [线性方程组](/linear-algebra-exercises/4-linear-equations-system)
+- [相似矩阵](/linear-algebra-exercises/5-similar)
+- [二次型](/linear-algebra-exercises/6-quadratic-form)
+
+### 概率统计（习题）
+- [随机事件与概率](/probability-exercises/1-random-events-and-probability)
+- [随机变量及其分布](/probability-exercises/2-random-variables-and-distribution)
+- [数字特征](/probability-exercises/3-digital-features)
+- [大数定律与中心极限定理](/probability-exercises/4-law-of-large-numbers-and-central-limit-theorem)
+- [数理统计](/probability-exercises/5-mathematical-statistics)
+
