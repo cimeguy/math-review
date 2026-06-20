@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
-import { withBase } from 'vitepress'
 
+// 存的是 route.path，浏览器里它已经是带 base 和 .html 的完整路径
+// （见 vitepress router：route.path = location.pathname），直接当 href 用，
+// 不能再 withBase，否则会把 base 拼两次变成 /math-review/math-review/... 404。
 const last = ref<{ path: string; title: string } | null>(null)
 
 onMounted(() => {
@@ -15,7 +17,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <a v-if="last" class="continue-reading" :href="withBase(last.path)">
+  <a v-if="last" class="continue-reading" :href="last.path">
     <span class="cr-icon">📖</span>
     <span class="cr-text">继续上次阅读：<strong>{{ last.title }}</strong></span>
     <span class="cr-arrow">→</span>

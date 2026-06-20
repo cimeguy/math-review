@@ -10,8 +10,10 @@ const { Layout } = DefaultTheme
 const route = useRoute()
 const { page } = useData()
 
+// 生产环境 route.path 带 base，首页是 '/math-review/'（以 / 结尾），
+// 内容页一定以具体的 .html 结尾。故用「以 / 结尾」判定首页/目录页并排除。
 const isContentPage = (path: string) =>
-  !!path && path !== '/' && !path.endsWith('/index.html')
+  !!path && !path.endsWith('/') && !path.endsWith('/index.html')
 
 const scrollKey = (path: string) => `math-scroll:${path}`
 
